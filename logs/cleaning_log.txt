@@ -1,0 +1,9 @@
+[2026-12-19 14:12:25] Reading raw file: data/raw_hospitality_sales.csv
+[2026-12-19 14:12:25] started with 12150 rows and 11 columns.
+[2026-12-19 14:12:25] Removed 140 duplicate rows; 12010 rows left.
+[2026-12-19 14:12:25] Normalized 200 booking_states values.
+[2026-12-19 14:12:25] checked booking_date (0 invalid dates dropped).
+[2026-12-19 14:12:25] Filled 120 missing guests_count entries with median 3.0.
+[2026-12-19 14:12:25] Resolved 90 missing revenue_inr values(0 fell back to median Rs 95,313.22).
+[2026-12-19 14:12:25] Capped 136 revenue outliers between Rs 0.00 and Rs 545,197.84.
+[2026-12-19 14:12:25] Wrote 12010 clean rows to data/cleaned_hospitality_sales.csv

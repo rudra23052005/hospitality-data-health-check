@@ -1,0 +1,11 @@
+01_monthly_revenue_trend.png: Tracks revenue over time; peak months align with winter/wedding demand.
+02_revenue_by_property.png: shows which heritage properties carry the biggest share of total sales.
+03_revenue_by_category.png: compare room/suite stays against dining and banquet revenue
+04_bookings_by_channel.png: Highlights relianceon direct vs. OTA and corporate channels.
+05_revenue_by_channel.png: Contrasts volume vs. ticket size across booking channles
+06_booking_states_counts.png: Shows confirmed bookings vs. cancellations and no-shows
+07_seasonality_avg_revenue.png: Confirms seasonal swings across winter peaks and monsoon dips.
+08+checkins_by_weekday.png: Shows weekend vs. weekday arrival patterns.
+09_revenue_histogram.png: Right-skewed distribution after capping extreme spikes.
+10_revenue_boxplot_category.png: Compares median spend and spread across offerings.
+11_lead_time_distribution.png: Lead times span 0-90 days (mean 44.9d, median 45.0d).
