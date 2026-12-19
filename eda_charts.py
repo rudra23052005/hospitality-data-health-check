@@ -113,7 +113,7 @@ def make_charts(
     plt.tight_layout()
     plt.savefig(out_path / "08_checkins_by_weekday.png", dpi=150)
     plt.close()
-    notes.append("08+checkins_by_weekday.png: Shows weekend vs. weekday arrival patterns.")
+    notes.append("08_checkins_by_weekday.png: Shows weekend vs. weekday arrival patterns.")
 
 
     plt.figure(figsize=(8.5, 4.5))
